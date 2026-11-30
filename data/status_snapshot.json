@@ -308,7 +308,7 @@
   "anglian:AWS00056": {
     "latest_event_end_ms": 1795060227000,
     "latest_event_start_ms": 1795059667000,
-    "status": 0,
+    "status": -1,
     "status_start_ms": 1795060824000
   },
   "anglian:AWS00057": {
@@ -1304,7 +1304,7 @@
   "anglian:AWS00234": {
     "latest_event_end_ms": 1795901965000,
     "latest_event_start_ms": 1795897874000,
-    "status": -1,
+    "status": 0,
     "status_start_ms": 1795902384000
   },
   "anglian:AWS00235": {
@@ -1334,13 +1334,13 @@
   "anglian:AWS00239": {
     "latest_event_end_ms": 1742217357000,
     "latest_event_start_ms": 1742217356000,
-    "status": -1,
+    "status": 0,
     "status_start_ms": 1742217357000
   },
   "anglian:AWS00240": {
     "latest_event_end_ms": 1792323911000,
     "latest_event_start_ms": 1792321992000,
-    "status": -1,
+    "status": 0,
     "status_start_ms": 1792323978000
   },
   "anglian:AWS00241": {
@@ -1352,7 +1352,7 @@
   "anglian:AWS00242": {
     "latest_event_end_ms": 1742217357000,
     "latest_event_start_ms": 1742217356000,
-    "status": -1,
+    "status": 0,
     "status_start_ms": 1742217357000
   },
   "anglian:AWS00243": {
@@ -1824,10 +1824,10 @@
     "status_start_ms": 1794907874000
   },
   "anglian:AWS00332": {
-    "latest_event_end_ms": 1796040901000,
-    "latest_event_start_ms": 1796040001000,
-    "status": 0,
-    "status_start_ms": 1796040929000
+    "latest_event_end_ms": null,
+    "latest_event_start_ms": 1796041801000,
+    "status": 1,
+    "status_start_ms": 1796041822000
   },
   "anglian:AWS00333": {
     "latest_event_end_ms": 1794905419000,
@@ -3158,7 +3158,7 @@
   "anglian:AWS00569": {
     "latest_event_end_ms": 1795082303000,
     "latest_event_start_ms": 1795071790000,
-    "status": -1,
+    "status": 0,
     "status_start_ms": 1795082474000
   },
   "anglian:AWS00570": {
@@ -3944,7 +3944,7 @@
   "anglian:AWS00710": {
     "latest_event_end_ms": 1795089539000,
     "latest_event_start_ms": 1795063430000,
-    "status": 0,
+    "status": -1,
     "status_start_ms": 1795089632000
   },
   "anglian:AWS00711": {
@@ -4230,10 +4230,10 @@
     "status_start_ms": 1788030035000
   },
   "anglian:AWS00763": {
-    "latest_event_end_ms": null,
+    "latest_event_end_ms": 1796041801000,
     "latest_event_start_ms": 1796033701000,
-    "status": 1,
-    "status_start_ms": 1796033730000
+    "status": 0,
+    "status_start_ms": 1796041823000
   },
   "anglian:AWS00764": {
     "latest_event_end_ms": 1795929609000,
@@ -6860,7 +6860,7 @@
   "anglian:AWS01255": {
     "latest_event_end_ms": 1791277721000,
     "latest_event_start_ms": 1791277666000,
-    "status": -1,
+    "status": 0,
     "status_start_ms": 1791277865000
   },
   "anglian:AWS01256": {
@@ -7226,7 +7226,7 @@
   "anglian:AWS01324": {
     "latest_event_end_ms": 1794058819000,
     "latest_event_start_ms": 1794058808000,
-    "status": 0,
+    "status": -1,
     "status_start_ms": 1794059136000
   },
   "anglian:AWS01325": {
@@ -34770,8 +34770,8 @@
     "status_start_ms": 1795776521000
   },
   "south-west:SBB00377": {
-    "latest_event_end_ms": 1796042631000,
-    "latest_event_start_ms": 1796042381000,
+    "latest_event_end_ms": 1796043861000,
+    "latest_event_start_ms": 1796043661000,
     "status": -1,
     "status_start_ms": 1796037872000
   },
@@ -35016,10 +35016,10 @@
     "status_start_ms": 1795874045000
   },
   "south-west:SBB00419": {
-    "latest_event_end_ms": null,
+    "latest_event_end_ms": 1796044040000,
     "latest_event_start_ms": 1796041774000,
-    "status": 1,
-    "status_start_ms": 1796041774000
+    "status": 0,
+    "status_start_ms": 1796044040000
   },
   "south-west:SBB00420": {
     "latest_event_end_ms": 1795995001000,
@@ -35958,10 +35958,10 @@
     "status_start_ms": 1795846501000
   },
   "south-west:SBB00582": {
-    "latest_event_end_ms": 1796041941000,
-    "latest_event_start_ms": 1796041221000,
-    "status": 0,
-    "status_start_ms": 1796041941000
+    "latest_event_end_ms": null,
+    "latest_event_start_ms": 1796043851000,
+    "status": 1,
+    "status_start_ms": 1796043851000
   },
   "south-west:SBB00583": {
     "latest_event_end_ms": 1795650953000,
@@ -36006,10 +36006,10 @@
     "status_start_ms": 1795376974000
   },
   "south-west:SBB00591": {
-    "latest_event_end_ms": 1796043479000,
-    "latest_event_start_ms": 1796043239000,
-    "status": 0,
-    "status_start_ms": 1796043479000
+    "latest_event_end_ms": null,
+    "latest_event_start_ms": 1796044022000,
+    "status": 1,
+    "status_start_ms": 1796044022000
   },
   "south-west:SBB00592": {
     "latest_event_end_ms": 1795995326000,
@@ -36744,10 +36744,10 @@
     "status_start_ms": 1795845960000
   },
   "south-west:SBB00725": {
-    "latest_event_end_ms": 1796037670000,
-    "latest_event_start_ms": 1796035080000,
-    "status": 0,
-    "status_start_ms": 1796037670000
+    "latest_event_end_ms": null,
+    "latest_event_start_ms": 1796043300000,
+    "status": 1,
+    "status_start_ms": 1796043300000
   },
   "south-west:SBB00726": {
     "latest_event_end_ms": 1795926236000,
@@ -36960,10 +36960,10 @@
     "status_start_ms": 1795003337000
   },
   "south-west:SBB00762": {
-    "latest_event_end_ms": null,
+    "latest_event_end_ms": 1796043579000,
     "latest_event_start_ms": 1796043458000,
-    "status": 1,
-    "status_start_ms": 1796043458000
+    "status": 0,
+    "status_start_ms": 1796043579000
   },
   "south-west:SBB00763": {
     "latest_event_end_ms": 1795522171000,
@@ -39690,10 +39690,10 @@
     "status_start_ms": 1795897690000
   },
   "south-west:SBB01247": {
-    "latest_event_end_ms": null,
-    "latest_event_start_ms": 1796043477000,
-    "status": 1,
-    "status_start_ms": 1796043477000
+    "latest_event_end_ms": 1796044144000,
+    "latest_event_start_ms": 1796044128000,
+    "status": 0,
+    "status_start_ms": 1796044144000
   },
   "south-west:SBB01248": {
     "latest_event_end_ms": 1795179217000,
@@ -39786,10 +39786,10 @@
     "status_start_ms": 1795176698000
   },
   "south-west:SBB01264": {
-    "latest_event_end_ms": 1796041525000,
-    "latest_event_start_ms": 1796041203000,
+    "latest_event_end_ms": 1796044009000,
+    "latest_event_start_ms": 1796043798000,
     "status": 0,
-    "status_start_ms": 1796041525000
+    "status_start_ms": 1796044009000
   },
   "south-west:SBB01265": {
     "latest_event_end_ms": 1795884900000,
@@ -40146,10 +40146,10 @@
     "status_start_ms": 1789536440000
   },
   "south-west:SBB01327": {
-    "latest_event_end_ms": null,
+    "latest_event_end_ms": 1796043521000,
     "latest_event_start_ms": 1796042731000,
-    "status": 1,
-    "status_start_ms": 1796042731000
+    "status": 0,
+    "status_start_ms": 1796043521000
   },
   "south-west:SBB01328": {
     "latest_event_end_ms": 1795028464000,
@@ -40224,10 +40224,10 @@
     "status_start_ms": 1795518600000
   },
   "south-west:SBB01342": {
-    "latest_event_end_ms": null,
+    "latest_event_end_ms": 1796043790000,
     "latest_event_start_ms": 1796042260000,
-    "status": 1,
-    "status_start_ms": 1796042260000
+    "status": 0,
+    "status_start_ms": 1796043790000
   },
   "south-west:SBB01344": {
     "latest_event_end_ms": 1795377336000,
@@ -41868,10 +41868,10 @@
     "status_start_ms": 1795955803000
   },
   "southern:SWS00214": {
-    "latest_event_end_ms": null,
+    "latest_event_end_ms": 1796042176000,
     "latest_event_start_ms": 1795869561000,
-    "status": 1,
-    "status_start_ms": 1795869561000
+    "status": 0,
+    "status_start_ms": 1796042176000
   },
   "southern:SWS00215": {
     "latest_event_end_ms": 1780424392000,
@@ -42474,10 +42474,10 @@
     "status_start_ms": 1794896160000
   },
   "southern:SWS00316": {
-    "latest_event_end_ms": 1796039397000,
-    "latest_event_start_ms": 1796027187000,
-    "status": 0,
-    "status_start_ms": 1796039397000
+    "latest_event_end_ms": null,
+    "latest_event_start_ms": 1796039856000,
+    "status": 1,
+    "status_start_ms": 1796039856000
   },
   "southern:SWS00317": {
     "latest_event_end_ms": 1794913545000,
@@ -43286,8 +43286,8 @@
   "southern:SWS00456": {
     "latest_event_end_ms": 1793099241000,
     "latest_event_start_ms": 1793086638000,
-    "status": 0,
-    "status_start_ms": 1793099241000
+    "status": -1,
+    "status_start_ms": 1796029200000
   },
   "southern:SWS00457": {
     "latest_event_end_ms": 1794907800000,
@@ -43549,9 +43549,9 @@
   },
   "southern:SWS00503": {
     "latest_event_end_ms": null,
-    "latest_event_start_ms": 1796031194000,
+    "latest_event_start_ms": 1796042816000,
     "status": 1,
-    "status_start_ms": 1796031194000
+    "status_start_ms": 1796042816000
   },
   "southern:SWS00504": {
     "latest_event_end_ms": 1772799300000,
@@ -43662,10 +43662,10 @@
     "status_start_ms": 1795054609000
   },
   "southern:SWS00524": {
-    "latest_event_end_ms": null,
+    "latest_event_end_ms": 1796042308000,
     "latest_event_start_ms": 1796039816000,
-    "status": 1,
-    "status_start_ms": 1796039816000
+    "status": 0,
+    "status_start_ms": 1796042308000
   },
   "southern:SWS00525": {
     "latest_event_end_ms": 1794931725000,
@@ -44892,10 +44892,10 @@
     "status_start_ms": 1729111680000
   },
   "southern:SWS00741": {
-    "latest_event_end_ms": 1796035890000,
-    "latest_event_start_ms": 1796030160000,
-    "status": 0,
-    "status_start_ms": 1796035890000
+    "latest_event_end_ms": null,
+    "latest_event_start_ms": 1796042342000,
+    "status": 1,
+    "status_start_ms": 1796042342000
   },
   "southern:SWS00742": {
     "latest_event_end_ms": null,
@@ -45612,10 +45612,10 @@
     "status_start_ms": 1795886160000
   },
   "southern:SWS00866": {
-    "latest_event_end_ms": 1796038638000,
-    "latest_event_start_ms": 1796038598000,
+    "latest_event_end_ms": 1796042145000,
+    "latest_event_start_ms": 1796042104000,
     "status": 0,
-    "status_start_ms": 1796038638000
+    "status_start_ms": 1796042145000
   },
   "southern:SWS00867": {
     "latest_event_end_ms": 1795890317000,
@@ -46713,7 +46713,7 @@
     "latest_event_end_ms": null,
     "latest_event_start_ms": null,
     "status": 0,
-    "status_start_ms": 1796042840000
+    "status_start_ms": 1796043749000
   },
   "thames:TWL00000": {
     "latest_event_end_ms": 1795054920000,
@@ -71094,10 +71094,10 @@
     "status_start_ms": 1795880760000
   },
   "wessex:WXW01112": {
-    "latest_event_end_ms": null,
+    "latest_event_end_ms": 1796042280000,
     "latest_event_start_ms": 1796040720000,
-    "status": 1,
-    "status_start_ms": 1796040720000
+    "status": 0,
+    "status_start_ms": 1796042280000
   },
   "wessex:WXW01113": {
     "latest_event_end_ms": null,
@@ -71138,8 +71138,8 @@
   "wessex:WXW01120": {
     "latest_event_end_ms": 1795073432000,
     "latest_event_start_ms": 1795073221000,
-    "status": -1,
-    "status_start_ms": null
+    "status": 0,
+    "status_start_ms": 1795073432000
   },
   "wessex:WXW01121": {
     "latest_event_end_ms": 1771242240000,
@@ -72948,10 +72948,10 @@
     "status_start_ms": 1795919322000
   },
   "yorkshire:YWS00124": {
-    "latest_event_end_ms": 1796029337000,
-    "latest_event_start_ms": 1796029327000,
-    "status": 0,
-    "status_start_ms": 1796029337000
+    "latest_event_end_ms": null,
+    "latest_event_start_ms": 1796041440000,
+    "status": 1,
+    "status_start_ms": 1796041440000
   },
   "yorkshire:YWS00125": {
     "latest_event_end_ms": 1795882143000,
@@ -73770,10 +73770,10 @@
     "status_start_ms": 1795874460000
   },
   "yorkshire:YWS00270": {
-    "latest_event_end_ms": 1796028360000,
-    "latest_event_start_ms": 1796027520000,
-    "status": 0,
-    "status_start_ms": 1796028360000
+    "latest_event_end_ms": null,
+    "latest_event_start_ms": 1796041920000,
+    "status": 1,
+    "status_start_ms": 1796041920000
   },
   "yorkshire:YWS00271": {
     "latest_event_end_ms": 1795868160000,
@@ -75918,10 +75918,10 @@
     "status_start_ms": 1753157760000
   },
   "yorkshire:YWS00639": {
-    "latest_event_end_ms": 1796039927000,
-    "latest_event_start_ms": 1796039902000,
+    "latest_event_end_ms": 1796042287000,
+    "latest_event_start_ms": 1796041997000,
     "status": 0,
-    "status_start_ms": 1796039927000
+    "status_start_ms": 1796042287000
   },
   "yorkshire:YWS00640": {
     "latest_event_end_ms": 1782492286000,
@@ -83070,10 +83070,10 @@
     "status_start_ms": 1769319545000
   },
   "yorkshire:YWS01872": {
-    "latest_event_end_ms": null,
+    "latest_event_end_ms": 1796041860000,
     "latest_event_start_ms": 1796040120000,
-    "status": 1,
-    "status_start_ms": 1796040120000
+    "status": 0,
+    "status_start_ms": 1796041860000
   },
   "yorkshire:YWS01873": {
     "latest_event_end_ms": 1795865338000,
