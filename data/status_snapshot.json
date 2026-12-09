@@ -1160,7 +1160,7 @@
   "anglian:AWS00207": {
     "latest_event_end_ms": 1794903243000,
     "latest_event_start_ms": 1794903006000,
-    "status": 0,
+    "status": -1,
     "status_start_ms": 1794903359000
   },
   "anglian:AWS00208": {
@@ -1524,10 +1524,10 @@
     "status_start_ms": 1787814027000
   },
   "anglian:AWS00271": {
-    "latest_event_end_ms": 1796829301000,
-    "latest_event_start_ms": 1796828401000,
-    "status": 0,
-    "status_start_ms": 1796829323000
+    "latest_event_end_ms": null,
+    "latest_event_start_ms": 1796854501000,
+    "status": 1,
+    "status_start_ms": 1796854522000
   },
   "anglian:AWS00272": {
     "latest_event_end_ms": 1743483390000,
@@ -36336,10 +36336,10 @@
     "status_start_ms": 1795516257000
   },
   "south-west:SBB00650": {
-    "latest_event_end_ms": 1796857073000,
-    "latest_event_start_ms": 1796857022000,
+    "latest_event_end_ms": 1796857184000,
+    "latest_event_start_ms": 1796857113000,
     "status": 0,
-    "status_start_ms": 1796857073000
+    "status_start_ms": 1796857184000
   },
   "south-west:SBB00651": {
     "latest_event_end_ms": 1796479941000,
@@ -36960,10 +36960,10 @@
     "status_start_ms": 1796685354000
   },
   "south-west:SBB00762": {
-    "latest_event_end_ms": null,
+    "latest_event_end_ms": 1796857192000,
     "latest_event_start_ms": 1796857001000,
-    "status": 1,
-    "status_start_ms": 1796857001000
+    "status": 0,
+    "status_start_ms": 1796857192000
   },
   "south-west:SBB00763": {
     "latest_event_end_ms": 1796309041000,
@@ -46725,7 +46725,7 @@
     "latest_event_end_ms": null,
     "latest_event_start_ms": null,
     "status": 0,
-    "status_start_ms": 1796856429000
+    "status_start_ms": 1796857303000
   },
   "thames:TWL00000": {
     "latest_event_end_ms": 1796241360000,
@@ -79872,10 +79872,10 @@
     "status_start_ms": 1795878960000
   },
   "yorkshire:YWS01329": {
-    "latest_event_end_ms": 1796804869000,
-    "latest_event_start_ms": 1796804660000,
-    "status": 0,
-    "status_start_ms": 1796804869000
+    "latest_event_end_ms": null,
+    "latest_event_start_ms": 1796856158000,
+    "status": 1,
+    "status_start_ms": 1796856158000
   },
   "yorkshire:YWS01330": {
     "latest_event_end_ms": 1796204960000,
