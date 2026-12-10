@@ -584,7 +584,7 @@
   "anglian:AWS00105": {
     "latest_event_end_ms": 1795048907000,
     "latest_event_start_ms": 1795048797000,
-    "status": 0,
+    "status": -1,
     "status_start_ms": 1795049138000
   },
   "anglian:AWS00106": {
@@ -21524,8 +21524,8 @@
   "severn-trent:SVT00630": {
     "latest_event_end_ms": 1796873100000,
     "latest_event_start_ms": 1796872863000,
-    "status": 0,
-    "status_start_ms": 1796873100000
+    "status": -1,
+    "status_start_ms": 1796877660000
   },
   "severn-trent:SVT00631": {
     "latest_event_end_ms": 1794908296000,
@@ -22662,10 +22662,10 @@
     "status_start_ms": 1796224164000
   },
   "severn-trent:SVT00842": {
-    "latest_event_end_ms": 1796874600000,
-    "latest_event_start_ms": 1796873760000,
-    "status": 0,
-    "status_start_ms": 1796874600000
+    "latest_event_end_ms": null,
+    "latest_event_start_ms": 1796876324000,
+    "status": 1,
+    "status_start_ms": 1796876324000
   },
   "severn-trent:SVT00843": {
     "latest_event_end_ms": 1749604124000,
@@ -46725,7 +46725,7 @@
     "latest_event_end_ms": null,
     "latest_event_start_ms": null,
     "status": 0,
-    "status_start_ms": 1796877086000
+    "status_start_ms": 1796878026000
   },
   "thames:TWL00000": {
     "latest_event_end_ms": 1796241360000,
