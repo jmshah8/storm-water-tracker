@@ -4860,10 +4860,10 @@
     "status_start_ms": 1792864986000
   },
   "anglian:AWS00880": {
-    "latest_event_end_ms": null,
+    "latest_event_end_ms": 1797292887000,
     "latest_event_start_ms": 1797286188000,
-    "status": 1,
-    "status_start_ms": 1797286202000
+    "status": 0,
+    "status_start_ms": 1797292945000
   },
   "anglian:AWS00881": {
     "latest_event_end_ms": 1796240422000,
@@ -7400,7 +7400,7 @@
   "anglian:AWS01357": {
     "latest_event_end_ms": 1765303298000,
     "latest_event_start_ms": 1765294701000,
-    "status": 0,
+    "status": -1,
     "status_start_ms": 1765303308000
   },
   "anglian:AWS01358": {
@@ -23705,6 +23705,12 @@
     "status": 0,
     "status_start_ms": 1797114357000
   },
+  "severn-trent:SVT01030": {
+    "latest_event_end_ms": null,
+    "latest_event_start_ms": null,
+    "status": -1,
+    "status_start_ms": 1797294360000
+  },
   "severn-trent:SVT01031": {
     "latest_event_end_ms": 1796221114000,
     "latest_event_start_ms": 1796211600000,
@@ -27527,6 +27533,12 @@
     "status": 0,
     "status_start_ms": 1795897200000
   },
+  "severn-trent:SVT01743": {
+    "latest_event_end_ms": null,
+    "latest_event_start_ms": null,
+    "status": 0,
+    "status_start_ms": 1797294360000
+  },
   "severn-trent:SVT01745": {
     "latest_event_end_ms": 1774911459000,
     "latest_event_start_ms": 1774911127000,
@@ -28062,8 +28074,8 @@
     "status_start_ms": 1796902860000
   },
   "severn-trent:SVT01840": {
-    "latest_event_end_ms": 1794912412000,
-    "latest_event_start_ms": 1794898273000,
+    "latest_event_end_ms": null,
+    "latest_event_start_ms": null,
     "status": 0,
     "status_start_ms": 1794912412000
   },
@@ -50643,7 +50655,7 @@
     "latest_event_end_ms": 1796876760000,
     "latest_event_start_ms": 1796874480000,
     "status": 0,
-    "status_start_ms": 1797292320000
+    "status_start_ms": 1797293280000
   },
   "united-utilities:UUP00081": {
     "latest_event_end_ms": 1797115680000,
@@ -51531,7 +51543,7 @@
     "latest_event_end_ms": 1796879160000,
     "latest_event_start_ms": 1796869200000,
     "status": 0,
-    "status_start_ms": 1797292560000
+    "status_start_ms": 1797293400000
   },
   "united-utilities:UUP00231": {
     "latest_event_end_ms": 1794318097000,
@@ -56151,7 +56163,7 @@
     "latest_event_end_ms": 1796953920000,
     "latest_event_start_ms": 1796912733000,
     "status": 0,
-    "status_start_ms": 1797292560000
+    "status_start_ms": 1797293520000
   },
   "united-utilities:UUP01009": {
     "latest_event_end_ms": 1796919208000,
@@ -60843,7 +60855,7 @@
     "latest_event_end_ms": 1796950560000,
     "latest_event_start_ms": 1796868360000,
     "status": 0,
-    "status_start_ms": 1797292440000
+    "status_start_ms": 1797293280000
   },
   "united-utilities:UUP01798": {
     "latest_event_end_ms": 1785864600000,
@@ -61476,10 +61488,10 @@
     "status_start_ms": 1797280440000
   },
   "united-utilities:UUP01905": {
-    "latest_event_end_ms": 1797288600000,
-    "latest_event_start_ms": 1797288240000,
-    "status": 0,
-    "status_start_ms": 1797288600000
+    "latest_event_end_ms": null,
+    "latest_event_start_ms": 1797293280000,
+    "status": 1,
+    "status_start_ms": 1797293280000
   },
   "united-utilities:UUP01906": {
     "latest_event_end_ms": 1797105795000,
@@ -62658,10 +62670,10 @@
     "status_start_ms": 1787908920000
   },
   "united-utilities:UUP02103": {
-    "latest_event_end_ms": 1797170189000,
-    "latest_event_start_ms": 1797155690000,
-    "status": 0,
-    "status_start_ms": 1797170189000
+    "latest_event_end_ms": null,
+    "latest_event_start_ms": 1797293311000,
+    "status": 1,
+    "status_start_ms": 1797293311000
   },
   "united-utilities:UUP02104": {
     "latest_event_end_ms": 1735711800000,
@@ -63122,8 +63134,8 @@
   "united-utilities:UUP02180": {
     "latest_event_end_ms": 1797264876000,
     "latest_event_start_ms": 1797264867000,
-    "status": -1,
-    "status_start_ms": 1797290915000
+    "status": 0,
+    "status_start_ms": 1797293387000
   },
   "united-utilities:UUP02182": {
     "latest_event_end_ms": 1795883640000,
